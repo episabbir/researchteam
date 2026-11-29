@@ -694,3 +694,4 @@ main{padding-bottom:0!important}.gp>section:last-child{margin-bottom:0}.gfoot{ma
 .slide .pic{aspect-ratio:1;border-radius:50%;overflow:hidden;background:#f3effc;box-shadow:0 10px 26px rgba(59,42,102,.18);border:4px solid #fff}
 .slide .txt{border-top:0;padding:12px 6px 0;text-align:center}
 .slide .txt p{font-size:14.5px}
+.gfoot-loc{display:inline-block;margin-top:4px}
