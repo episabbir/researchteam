@@ -663,3 +663,4 @@ body,main,.site-nav,header{background:#fff!important}
 .gfoot{text-align:center;font-size:14px;padding:22px 16px 30px;border-top:1px solid #ece6f7;margin-top:30px}
 .ga-hero h1+p{margin-top:14px}
 .gj-req{color:#c0262d}
+.gaim-top{display:flex;justify-content:space-between;align-items:flex-start}.gaim-top .gaim-by{margin-top:4px}
