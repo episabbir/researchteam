@@ -664,3 +664,5 @@ body,main,.site-nav,header{background:#fff!important}
 .ga-hero h1+p{margin-top:14px}
 .gj-req{color:#c0262d}
 .gaim-top{display:flex;justify-content:space-between;align-items:flex-start}.gaim-top .gaim-by{margin-top:4px}
+/* 2026-11-29: tighter space after Join us */
+main{padding-bottom:0!important}.gp>section:last-child{margin-bottom:0}.gfoot{margin-top:28px;padding-top:18px}
