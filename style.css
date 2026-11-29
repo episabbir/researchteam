@@ -642,3 +642,24 @@ body,main,.site-nav,header{background:#fff!important}
 .gaim p{font:italic 21px/1.4 Lora,serif;margin:4px 0 10px;color:#000}
 .gaim-by{font-size:14px;color:#3b2a66}
 @media (max-width:900px){.gh-row{flex-direction:column;align-items:stretch;gap:20px}.gaim{flex:none}.gaim p{font-size:19px}}
+
+/* 2026-11-29: sticky top bar, Join us form, footer */
+.gbar{position:sticky;top:0;z-index:50}
+.gj-open{background:#7a5cc4;color:#fff;border:0;border-radius:999px;padding:12px 22px;font:inherit;font-size:16px;cursor:pointer}
+.gj-open:hover,.gj-open:focus-visible{background:#3b2a66}
+#gjdlg{border:0;border-radius:20px;padding:28px;max-width:520px;width:calc(100% - 32px);max-height:90vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.25);color:#000}
+#gjdlg::backdrop{background:rgba(59,42,102,.5);backdrop-filter:blur(2px)}
+#gjdlg h2{margin:0 0 4px;font-size:26px}.gj-sub{margin:0 0 16px}
+#gjform label{display:block;font-size:15px;font-weight:700;margin:0 0 12px}
+#gjform input:not([type=checkbox]):not([type=hidden]),#gjform textarea{display:block;width:100%;box-sizing:border-box;margin-top:5px;padding:10px 12px;border:1px solid #cfc4ea;border-radius:10px;font:inherit;font-weight:400;font-size:16px;background:#fff;color:#000}
+#gjform input:focus,#gjform textarea:focus{outline:2px solid #7a5cc4;outline-offset:1px;border-color:#7a5cc4}
+#gjform textarea{resize:vertical}
+.gj-hp{position:absolute;left:-9999px;opacity:0}
+.gj-send{background:#7a5cc4;color:#fff;border:0;border-radius:999px;padding:11px 26px;font:inherit;font-size:16px;cursor:pointer}
+.gj-send:hover{background:#3b2a66}.gj-send:disabled{opacity:.6;cursor:wait}
+.gj-err{background:#fdecec;border-radius:8px;padding:8px 12px;margin:0 0 12px;font-size:15px}
+.gj-note{font-size:14px;margin:12px 0 0}
+#gj-done p{margin:6px 0 18px}
+.gfoot{text-align:center;font-size:14px;padding:22px 16px 30px;border-top:1px solid #ece6f7;margin-top:30px}
+.ga-hero h1+p{margin-top:14px}
+.gj-req{color:#c0262d}
