@@ -666,3 +666,22 @@ body,main,.site-nav,header{background:#fff!important}
 .gaim-top{display:flex;justify-content:space-between;align-items:flex-start}.gaim-top .gaim-by{margin-top:4px}
 /* 2026-11-29: tighter space after Join us */
 main{padding-bottom:0!important}.gp>section:last-child{margin-bottom:0}.gfoot{margin-top:28px;padding-top:18px}
+
+/* 2026-11-29: photo topic images with names, examples only under each */
+.slide .pic{aspect-ratio:1}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.slide .txt p{margin:0;font-size:14.5px}
+.slide:not([data-pos="0"]) .txt{border-top-color:#d9cdf3}
+.stage{height:440px}
+@media (max-width:700px){.stage{height:380px}}
+.slide:not([data-pos="0"]) .txt{display:none}
+.slide{width:min(62vw,210px)}
+.slide .txt{padding:10px 14px 12px}.slide .txt p{font-size:14px}
+.stage{height:370px}
+@media (max-width:700px){.stage{height:340px}}
+.slide .pic{aspect-ratio:5/4}.slide img{object-position:center top}
+.stage{height:340px}
+@media (max-width:700px){.stage{height:310px}}
+.slide .pic{aspect-ratio:10/9}
+.stage{height:355px}
+@media (max-width:700px){.stage{height:325px}}
