@@ -634,10 +634,11 @@ body,main,.site-nav,header{background:#fff!important}
 .ga-join{background:#3b2a66;color:#fff;border-radius:18px;padding:24px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px}.ga-join h2,.ga-join p{color:#fff}
 /*x*/.gb-join{border:2px solid #7a5cc4;border-radius:18px;padding:20px 24px;display:flex;justify-content:space-between;align-items:center}.gb-join a{background:#7a5cc4;color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;text-decoration:none}.ga-join a{background:#fff;color:#3b2a66;border-radius:999px;padding:10px 18px;font-weight:700;text-decoration:none;white-space:nowrap}
 
-/* 2026-11-29: "Our aim" box beside the group name */
+/* 2026-11-29: "Our aim" box beside the group name (option C) */
 .gbar-mark{flex:none}
-.gh-row{display:flex;gap:40px;align-items:flex-start}.gh-txt{flex:1 1 auto;min-width:0}
-.gaim{flex:0 0 250px;margin-top:62px;background:#f3effc;border-left:3px solid #7a5cc4;border-radius:12px;padding:12px 16px}
-.gaim-by{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#3b2a66;margin-bottom:4px}
-.gaim p{font:italic 16px/1.45 Lora,serif;margin:0;color:#000}
-@media (max-width:900px){.gh-row{flex-direction:column;align-items:stretch;gap:18px}.gaim{flex:none;margin-top:0}}
+.gh-row{display:flex;gap:40px;align-items:center}.gh-txt{flex:1 1 auto;min-width:0}
+.gaim{flex:0 0 300px;background:#f3effc;border-left:4px solid #7a5cc4;border-radius:16px;padding:20px 24px}
+.gaim-q{font:700 54px/.6 Lora,serif;color:#7a5cc4;display:block;margin-top:14px}
+.gaim p{font:italic 21px/1.4 Lora,serif;margin:4px 0 10px;color:#000}
+.gaim-by{font-size:14px;color:#3b2a66}
+@media (max-width:900px){.gh-row{flex-direction:column;align-items:stretch;gap:20px}.gaim{flex:none}.gaim p{font-size:19px}}
