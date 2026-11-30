@@ -701,3 +701,26 @@ main{padding-bottom:0!important}.gp>section:last-child{margin-bottom:0}.gfoot{ma
 .pp-tag-lead{background:#7a5cc4;color:#fff}
 .pp-tag-core,.pp-tag-assoc{background:#eee7fb;color:#3b2a66}
 .pd-lead.pd-core{background:#eee7fb;color:#3b2a66}
+
+/* 2026-11-30: Associate members (collapsible) */
+.assoc{margin-top:22px;background:#fff;border:1px solid #e4dcf6;border-radius:16px;overflow:hidden}
+.assoc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;font:700 19px/1.3 Lora,Georgia,serif;color:#000}
+.assoc summary::-webkit-details-marker{display:none}
+.assoc summary:hover{background:#f8f5fe}
+.assoc summary:focus-visible{outline:3px solid #f2b705;outline-offset:-3px}
+.assoc-ar{flex:none;color:#fff;background:#7a5cc4;border-radius:50%;padding:4px;width:30px;height:30px;box-sizing:border-box;transition:transform .25s}
+.assoc[open] .assoc-ar{transform:rotate(180deg)}
+.assoc-list{list-style:none;margin:0;padding:4px 20px 14px;border-top:1px solid #eee7fb;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 24px}
+.assoc-list li{padding:10px 0;border-bottom:1px solid #f1edf9}
+.assoc-list b{display:block;font:700 16px/1.35 Lora,Georgia,serif}
+.assoc-list span{display:block;font-size:15px;margin-top:2px}
+.assoc ul.assoc-list{padding:6px 20px 16px;margin:0}.assoc .assoc-list li{margin:0}
+.assoc-empty{padding:14px 20px 18px;border-top:1px solid #eee7fb}.assoc-empty p{margin:0 0 12px}.assoc-join{background:#7a5cc4;color:#fff;border:0;border-radius:999px;padding:9px 20px;font:inherit;font-size:15px;cursor:pointer}.assoc-join:hover,.assoc-join:focus-visible{background:#3b2a66}
+/* 2026-11-30: Associate members as a sub-section of Our team */
+.assoc{background:none;border:0;border-radius:0;margin-top:28px;overflow:visible}
+.assoc summary{display:inline-flex;justify-content:flex-start;gap:10px;padding:4px 0;font:700 19px/1.3 Lora,Georgia,serif}
+.assoc summary:hover{background:none;color:#3b2a66}
+.assoc summary:focus-visible{outline:3px solid #f2b705;outline-offset:3px;border-radius:6px}
+.assoc-ar{width:26px;height:26px;padding:3px;background:#eee7fb;color:#3b2a66}
+.assoc summary:hover .assoc-ar{background:#7a5cc4;color:#fff}
+.assoc-empty{border-top:0;padding:8px 0 0;max-width:760px}
