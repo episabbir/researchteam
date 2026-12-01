@@ -724,3 +724,5 @@ main{padding-bottom:0!important}.gp>section:last-child{margin-bottom:0}.gfoot{ma
 .assoc-ar{width:26px;height:26px;padding:3px;background:#eee7fb;color:#3b2a66}
 .assoc summary:hover .assoc-ar{background:#7a5cc4;color:#fff}
 .assoc-empty{border-top:0;padding:8px 0 0;max-width:760px}
+/* 2026-12-01: phone fix, carousel side pictures no longer widen the page */
+.stage{overflow-x:clip;overflow-y:visible}
